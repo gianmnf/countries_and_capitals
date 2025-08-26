@@ -2,156 +2,156 @@
 
 return [
     [
-        'country' => 'Afeganistão',
-        'capital' => 'Cabul'
+        'country' => 'Afghanistan',
+        'capital' => 'Kabul'
     ],
     [
-        'country' => 'África do Sul',
-        'capital' => 'Pretória'
+        'country' => 'South Africa',
+        'capital' => 'Pretoria'
     ],
     [
-        'country' => 'Albânia',
+        'country' => 'Albania',
         'capital' => 'Tirana'
     ],
     [
-        'country' => 'Alemanha',
-        'capital' => 'Berlim'
+        'country' => 'Germany',
+        'capital' => 'Berlin'
     ],
     [
         'country' => 'Andorra',
-        'capital' => 'Andorra-a-Velha'
+        'capital' => 'Andorra la Vella'
     ],
     [
         'country' => 'Angola',
         'capital' => 'Luanda'
     ],
     [
-        'country' => 'Antígua e Barbuda',
-        'capital' => 'São João'
+        'country' => 'Antigua and Barbuda',
+        'capital' => 'Saint John\'s'
     ],
     [
-        'country' => 'Arábia Saudita',
-        'capital' => 'Riade'
+        'country' => 'Saudi Arabia',
+        'capital' => 'Riyadh'
     ],
     [
-        'country' => 'Argélia',
-        'capital' => 'Argel'
+        'country' => 'Algeria',
+        'capital' => 'Algiers'
     ],
     [
         'country' => 'Argentina',
         'capital' => 'Buenos Aires'
     ],
     [
-        'country' => 'Arménia',
-        'capital' => 'Erevã'
+        'country' => 'Armenia',
+        'capital' => 'Yerevan'
     ],
     [
-        'country' => 'Austrália',
-        'capital' => 'Camberra'
+        'country' => 'Australia',
+        'capital' => 'Canberra'
     ],
     [
-        'country' => 'Áustria',
-        'capital' => 'Viena'
+        'country' => 'Austria',
+        'capital' => 'Vienna'
     ],
     [
-        'country' => 'Azerbaijão',
-        'capital' => 'Bacu'
+        'country' => 'Azerbaijan',
+        'capital' => 'Baku'
     ],
     [
         'country' => 'Bahamas',
         'capital' => 'Nassau'
     ],
     [
-        'country' => 'Bangladexe',
-        'capital' => 'Daca'
+        'country' => 'Bangladesh',
+        'capital' => 'Dhaka'
     ],
     [
         'country' => 'Barbados',
         'capital' => 'Bridgetown'
     ],
     [
-        'country' => 'Barém',
+        'country' => 'Bahrain',
         'capital' => 'Manama'
     ],
     [
-        'country' => 'Bélgica',
-        'capital' => 'Bruxelas'
+        'country' => 'Belgium',
+        'capital' => 'Brussels'
     ],
     [
         'country' => 'Belize',
-        'capital' => 'Belmopã'
+        'capital' => 'Belmopan'
     ],
     [
-        'country' => 'Benim',
-        'capital' => 'Porto Novo'
+        'country' => 'Benin',
+        'capital' => 'Porto-Novo'
     ],
     [
-        'country' => 'Bielorrússia',
+        'country' => 'Belarus',
         'capital' => 'Minsk'
     ],
     [
-        'country' => 'Bolívia',
+        'country' => 'Bolivia',
         'capital' => 'Sucre'
     ],
     [
-        'country' => 'Bósnia e Herzegovina',
-        'capital' => 'Saraievo'
+        'country' => 'Bosnia and Herzegovina',
+        'capital' => 'Sarajevo'
     ],
     [
-        'country' => 'Botsuana',
+        'country' => 'Botswana',
         'capital' => 'Gaborone'
     ],
     [
-        'country' => 'Brasil',
+        'country' => 'Brazil',
         'capital' => 'Brasília'
     ],
     [
         'country' => 'Brunei',
-        'capital' => 'Bandar Seri Begauã'
+        'capital' => 'Bandar Seri Begawan'
     ],
     [
-        'country' => 'Bulgária',
-        'capital' => 'Sófia'
+        'country' => 'Bulgaria',
+        'capital' => 'Sofia'
     ],
     [
-        'country' => 'Burquina Faso',
-        'capital' => 'Uagadugu'
+        'country' => 'Burkina Faso',
+        'capital' => 'Ouagadougou'
     ],
     [
         'country' => 'Burundi',
         'capital' => 'Bujumbura'
     ],
     [
-        'country' => 'Butão',
-        'capital' => 'Timbu'
+        'country' => 'Bhutan',
+        'capital' => 'Thimphu'
     ],
     [
-        'country' => 'Cabo Verde',
+        'country' => 'Cape Verde',
         'capital' => 'Praia'
     ],
     [
-        'country' => 'Camarões',
-        'capital' => 'Iaundé'
+        'country' => 'Cameroon',
+        'capital' => 'Yaoundé'
     ],
     [
-        'country' => 'Camboja',
-        'capital' => 'Pnom Pene'
+        'country' => 'Cambodia',
+        'capital' => 'Phnom Penh'
     ],
     [
-        'country' => 'Canadá',
-        'capital' => 'Otava'
+        'country' => 'Canada',
+        'capital' => 'Ottawa'
     ],
     [
-        'country' => 'Catar',
-        'capital' => 'Doa'
+        'country' => 'Qatar',
+        'capital' => 'Doha'
     ],
     [
-        'country' => 'Cazaquistão',
+        'country' => 'Kazakhstan',
         'capital' => 'Astana'
     ],
     [
-        'country' => 'Chade',
-        'capital' => 'Jamena'
+        'country' => 'Chad',
+        'capital' => 'N\'Djamena'
     ],
     [
         'country' => 'Chile',
@@ -159,563 +159,563 @@ return [
     ],
     [
         'country' => 'China',
-        'capital' => 'Pequim'
+        'capital' => 'Beijing'
     ],
     [
-        'country' => 'Chipre',
-        'capital' => 'Nicósia'
+        'country' => 'Cyprus',
+        'capital' => 'Nicosia'
     ],
     [
-        'country' => 'Colômbia',
+        'country' => 'Colombia',
         'capital' => 'Bogotá'
     ],
     [
-        'country' => 'Comores',
+        'country' => 'Comoros',
         'capital' => 'Moroni'
     ],
     [
-        'country' => 'Congo-Brazzaville',
-        'capital' => 'Brazavile'
+        'country' => 'Republic of the Congo',
+        'capital' => 'Brazzaville'
     ],
     [
-        'country' => 'Congo-Kinshasa',
-        'capital' => 'Quinxassa'
+        'country' => 'Democratic Republic of the Congo',
+        'capital' => 'Kinshasa'
     ],
     [
-        'country' => 'Coreia do Norte',
-        'capital' => 'Pionguiangue'
+        'country' => 'North Korea',
+        'capital' => 'Pyongyang'
     ],
     [
-        'country' => 'Coreia do Sul',
-        'capital' => 'Seul'
+        'country' => 'South Korea',
+        'capital' => 'Seoul'
     ],
     [
-        'country' => 'Cosovo',
+        'country' => 'Kosovo',
         'capital' => 'Pristina'
     ],
     [
-        'country' => 'Costa do Marfim',
-        'capital' => 'Iamussucro'
+        'country' => 'Ivory Coast',
+        'capital' => 'Yamoussoukro'
     ],
     [
         'country' => 'Costa Rica',
-        'capital' => 'São José'
+        'capital' => 'San José'
     ],
     [
-        'country' => 'Croácia',
-        'capital' => 'Zagrebe'
+        'country' => 'Croatia',
+        'capital' => 'Zagreb'
     ],
     [
-        'country' => 'Cuaite',
-        'capital' => 'Cidade do Cuaite'
+        'country' => 'Kuwait',
+        'capital' => 'Kuwait City'
     ],
     [
         'country' => 'Cuba',
         'capital' => 'Havana'
     ],
     [
-        'country' => 'Dinamarca',
-        'capital' => 'Copenhaga'
+        'country' => 'Denmark',
+        'capital' => 'Copenhagen'
     ],
     [
         'country' => 'Dominica',
         'capital' => 'Roseau'
     ],
     [
-        'country' => 'Egito',
+        'country' => 'Egypt',
         'capital' => 'Cairo'
     ],
     [
-        'country' => 'Emirados Árabes Unidos',
+        'country' => 'United Arab Emirates',
         'capital' => 'Abu Dhabi'
     ],
     [
-        'country' => 'Equador',
+        'country' => 'Ecuador',
         'capital' => 'Quito'
     ],
     [
-        'country' => 'Eritreia',
+        'country' => 'Eritrea',
         'capital' => 'Asmara'
     ],
     [
-        'country' => 'Eslováquia',
+        'country' => 'Slovakia',
         'capital' => 'Bratislava'
     ],
     [
-        'country' => 'Eslovénia',
-        'capital' => 'Liubliana'
+        'country' => 'Slovenia',
+        'capital' => 'Ljubljana'
     ],
     [
-        'country' => 'Espanha',
+        'country' => 'Spain',
         'capital' => 'Madrid'
     ],
     [
-        'country' => 'Estados Unidos',
+        'country' => 'United States',
         'capital' => 'Washington'
     ],
     [
-        'country' => 'Estónia',
-        'capital' => 'Talim'
+        'country' => 'Estonia',
+        'capital' => 'Tallinn'
     ],
     [
-        'country' => 'Etiópia',
-        'capital' => 'Adis Abeba'
+        'country' => 'Ethiopia',
+        'capital' => 'Addis Ababa'
     ],
     [
         'country' => 'Fiji',
         'capital' => 'Suva'
     ],
     [
-        'country' => 'Filipinas',
+        'country' => 'Philippines',
         'capital' => 'Manila'
     ],
     [
-        'country' => 'Finlândia',
-        'capital' => 'Helsínquia'
+        'country' => 'Finland',
+        'capital' => 'Helsinki'
     ],
     [
-        'country' => 'França',
+        'country' => 'France',
         'capital' => 'Paris'
     ],
     [
-        'country' => 'Gabão',
+        'country' => 'Gabon',
         'capital' => 'Libreville'
     ],
     [
-        'country' => 'Gâmbia',
+        'country' => 'Gambia',
         'capital' => 'Banjul'
     ],
     [
-        'country' => 'Gana',
-        'capital' => 'Acra'
+        'country' => 'Ghana',
+        'capital' => 'Accra'
     ],
     [
-        'country' => 'Geórgia',
+        'country' => 'Georgia',
         'capital' => 'Tbilisi'
     ],
     [
-        'country' => 'Granada',
-        'capital' => 'São Jorge'
+        'country' => 'Grenada',
+        'capital' => 'Saint George\'s'
     ],
     [
-        'country' => 'Grécia',
-        'capital' => 'Atenas'
+        'country' => 'Greece',
+        'capital' => 'Athens'
     ],
     [
         'country' => 'Guatemala',
-        'capital' => 'Cidade da Guatemala'
+        'capital' => 'Guatemala City'
     ],
     [
-        'country' => 'Guiana',
+        'country' => 'Guyana',
         'capital' => 'Georgetown'
     ],
     [
-        'country' => 'Guiné',
-        'capital' => 'Conacri'
+        'country' => 'Guinea',
+        'capital' => 'Conakry'
     ],
     [
-        'country' => 'Guiné Equatorial',
+        'country' => 'Equatorial Guinea',
         'capital' => 'Malabo'
     ],
     [
-        'country' => 'Guiné-Bissau',
+        'country' => 'Guinea-Bissau',
         'capital' => 'Bissau'
     ],
     [
         'country' => 'Haiti',
-        'capital' => 'Porto Príncipe'
+        'capital' => 'Port-au-Prince'
     ],
     [
-        'country' => 'Holanda',
-        'capital' => 'Amesterdão'
+        'country' => 'Netherlands',
+        'capital' => 'Amsterdam'
     ],
     [
         'country' => 'Honduras',
         'capital' => 'Tegucigalpa'
     ],
     [
-        'country' => 'Hungria',
-        'capital' => 'Budapeste'
+        'country' => 'Hungary',
+        'capital' => 'Budapest'
     ],
     [
-        'country' => 'Iémen',
-        'capital' => 'Sana'
+        'country' => 'Yemen',
+        'capital' => 'Sana\'a'
     ],
     [
-        'country' => 'Ilhas Marechal',
+        'country' => 'Marshall Islands',
         'capital' => 'Majuro'
     ],
     [
-        'country' => 'Índia',
-        'capital' => 'Nova Deli'
+        'country' => 'India',
+        'capital' => 'New Delhi'
     ],
     [
-        'country' => 'Indonésia',
-        'capital' => 'Jacarta'
+        'country' => 'Indonesia',
+        'capital' => 'Jakarta'
     ],
     [
-        'country' => 'Irão',
-        'capital' => 'Teerão'
+        'country' => 'Iran',
+        'capital' => 'Tehran'
     ],
     [
-        'country' => 'Iraque',
-        'capital' => 'Bagdade'
+        'country' => 'Iraq',
+        'capital' => 'Baghdad'
     ],
     [
-        'country' => 'Irlanda',
-        'capital' => 'Dublim'
+        'country' => 'Ireland',
+        'capital' => 'Dublin'
     ],
     [
-        'country' => 'Islândia',
-        'capital' => 'Reiquiavique'
+        'country' => 'Iceland',
+        'capital' => 'Reykjavik'
     ],
     [
         'country' => 'Jamaica',
         'capital' => 'Kingston'
     ],
     [
-        'country' => 'Japão',
-        'capital' => 'Tóquio'
+        'country' => 'Japan',
+        'capital' => 'Tokyo'
     ],
     [
-        'country' => 'Jibuti',
-        'capital' => 'Jibuti'
+        'country' => 'Djibouti',
+        'capital' => 'Djibouti'
     ],
     [
-        'country' => 'Jordânia',
-        'capital' => 'Amã'
+        'country' => 'Jordan',
+        'capital' => 'Amman'
     ],
     [
-        'country' => 'Koweit',
-        'capital' => 'Cidade do Koweit'
+        'country' => 'Kuwait',
+        'capital' => 'Kuwait City'
     ],
     [
         'country' => 'Laos',
         'capital' => 'Vientiane'
     ],
     [
-        'country' => 'Lesoto',
+        'country' => 'Lesotho',
         'capital' => 'Maseru'
     ],
     [
-        'country' => 'Letónia',
+        'country' => 'Latvia',
         'capital' => 'Riga'
     ],
     [
-        'country' => 'Líbano',
-        'capital' => 'Beirute'
+        'country' => 'Lebanon',
+        'capital' => 'Beirut'
     ],
     [
-        'country' => 'Libéria',
-        'capital' => 'Monróvia'
+        'country' => 'Liberia',
+        'capital' => 'Monrovia'
     ],
     [
-        'country' => 'Líbia',
-        'capital' => 'Trípoli'
+        'country' => 'Libya',
+        'capital' => 'Tripoli'
     ],
     [
-        'country' => 'Listenstaine',
+        'country' => 'Liechtenstein',
         'capital' => 'Vaduz'
     ],
     [
-        'country' => 'Lituânia',
+        'country' => 'Lithuania',
         'capital' => 'Vilnius'
     ],
     [
-        'country' => 'Luxemburgo',
-        'capital' => 'Luxemburgo'
+        'country' => 'Luxembourg',
+        'capital' => 'Luxembourg'
     ],
     [
-        'country' => 'Macedónia',
-        'capital' => 'Escópia'
+        'country' => 'North Macedonia',
+        'capital' => 'Skopje'
     ],
     [
-        'country' => 'Madagáscar',
+        'country' => 'Madagascar',
         'capital' => 'Antananarivo'
     ],
     [
-        'country' => 'Malásia',
+        'country' => 'Malaysia',
         'capital' => 'Kuala Lumpur'
     ],
     [
-        'country' => 'Maláui',
-        'capital' => 'Lilongue'
+        'country' => 'Malawi',
+        'capital' => 'Lilongwe'
     ],
     [
-        'country' => 'Maldivas',
+        'country' => 'Maldives',
         'capital' => 'Malé'
     ],
     [
         'country' => 'Mali',
-        'capital' => 'Bamaco'
+        'capital' => 'Bamako'
     ],
     [
         'country' => 'Malta',
-        'capital' => 'La Valeta'
+        'capital' => 'Valletta'
     ],
     [
-        'country' => 'Marrocos',
-        'capital' => 'Rabate'
+        'country' => 'Morocco',
+        'capital' => 'Rabat'
     ],
     [
-        'country' => 'Maurícia',
-        'capital' => 'Porto Luís'
+        'country' => 'Mauritius',
+        'capital' => 'Port Louis'
     ],
     [
-        'country' => 'Mauritânia',
-        'capital' => 'Nuaquechote'
+        'country' => 'Mauritania',
+        'capital' => 'Nouakchott'
     ],
     [
-        'country' => 'México',
-        'capital' => 'Cidade do México'
+        'country' => 'Mexico',
+        'capital' => 'Mexico City'
     ],
     [
-        'country' => 'Mianmar',
-        'capital' => 'Nepiedó'
+        'country' => 'Myanmar',
+        'capital' => 'Naypyidaw'
     ],
     [
-        'country' => 'Micronésia',
-        'capital' => 'Palicir'
+        'country' => 'Micronesia',
+        'capital' => 'Palikir'
     ],
     [
-        'country' => 'Moçambique',
+        'country' => 'Mozambique',
         'capital' => 'Maputo'
     ],
     [
-        'country' => 'Moldávia',
-        'capital' => 'Quixinau'
+        'country' => 'Moldova',
+        'capital' => 'Chișinău'
     ],
     [
-        'country' => 'Mónaco',
-        'capital' => 'Mónaco'
+        'country' => 'Monaco',
+        'capital' => 'Monaco'
     ],
     [
-        'country' => 'Mongólia',
-        'capital' => 'Ulã Bator'
+        'country' => 'Mongolia',
+        'capital' => 'Ulaanbaatar'
     ],
     [
         'country' => 'Montenegro',
         'capital' => 'Podgorica'
     ],
     [
-        'country' => 'Namíbia',
-        'capital' => 'Vinduque'
+        'country' => 'Namibia',
+        'capital' => 'Windhoek'
     ],
     [
         'country' => 'Nauru',
-        'capital' => 'Iarém'
+        'capital' => 'Yaren'
     ],
     [
         'country' => 'Nepal',
-        'capital' => 'Catmandu'
+        'capital' => 'Kathmandu'
     ],
     [
-        'country' => 'Nicarágua',
-        'capital' => 'Manágua'
+        'country' => 'Nicaragua',
+        'capital' => 'Managua'
     ],
     [
-        'country' => 'Níger',
-        'capital' => 'Niamei'
+        'country' => 'Niger',
+        'capital' => 'Niamey'
     ],
     [
-        'country' => 'Nigéria',
+        'country' => 'Nigeria',
         'capital' => 'Abuja'
     ],
     [
-        'country' => 'Noruega',
+        'country' => 'Norway',
         'capital' => 'Oslo'
     ],
     [
-        'country' => 'Nova Zelândia',
+        'country' => 'New Zealand',
         'capital' => 'Wellington'
     ],
     [
-        'country' => 'Omã',
-        'capital' => 'Mascate'
+        'country' => 'Oman',
+        'capital' => 'Muscat'
     ],
     [
-        'country' => 'Países Baixos',
-        'capital' => 'Amesterdão'
+        'country' => 'Netherlands',
+        'capital' => 'Amsterdam'
     ],
     [
-        'country' => 'Palaos',
+        'country' => 'Palau',
         'capital' => 'Ngerulmud'
     ],
     [
-        'country' => 'Panamá',
-        'capital' => 'Cidade do Panamá'
+        'country' => 'Panama',
+        'capital' => 'Panama City'
     ],
     [
-        'country' => 'Papua-Nova Guiné',
-        'capital' => 'Porto Moresby'
+        'country' => 'Papua New Guinea',
+        'capital' => 'Port Moresby'
     ],
     [
-        'country' => 'Paquistão',
-        'capital' => 'Islamabade'
+        'country' => 'Pakistan',
+        'capital' => 'Islamabad'
     ],
     [
-        'country' => 'Paraguai',
-        'capital' => 'Assunção'
+        'country' => 'Paraguay',
+        'capital' => 'Asunción'
     ],
     [
         'country' => 'Peru',
         'capital' => 'Lima'
     ],
     [
-        'country' => 'Polónia',
-        'capital' => 'Varsóvia'
+        'country' => 'Poland',
+        'capital' => 'Warsaw'
     ],
     [
         'country' => 'Portugal',
-        'capital' => 'Lisboa'
+        'capital' => 'Lisbon'
     ],
     [
-        'country' => 'Quénia',
+        'country' => 'Kenya',
         'capital' => 'Nairobi'
     ],
     [
-        'country' => 'Quirguistão',
-        'capital' => 'Bisqueque'
+        'country' => 'Kyrgyzstan',
+        'capital' => 'Bishkek'
     ],
     [
-        'country' => 'Quiribáti',
-        'capital' => 'Taraua do Sul'
+        'country' => 'Kiribati',
+        'capital' => 'South Tarawa'
     ],
     [
-        'country' => 'Reino Unido',
-        'capital' => 'Londres'
+        'country' => 'United Kingdom',
+        'capital' => 'London'
     ],
     [
-        'country' => 'República Centro-Africana',
+        'country' => 'Central African Republic',
         'capital' => 'Bangui'
     ],
     [
-        'country' => 'República Checa',
-        'capital' => 'Praga'
+        'country' => 'Czech Republic',
+        'capital' => 'Prague'
     ],
     [
-        'country' => 'República Dominicana',
-        'capital' => 'São Domingos'
+        'country' => 'Dominican Republic',
+        'capital' => 'Santo Domingo'
     ],
     [
-        'country' => 'Roménia',
-        'capital' => 'Bucareste'
+        'country' => 'Romania',
+        'capital' => 'Bucharest'
     ],
     [
-        'country' => 'Ruanda',
-        'capital' => 'Quigali'
+        'country' => 'Rwanda',
+        'capital' => 'Kigali'
     ],
     [
-        'country' => 'Rússia',
-        'capital' => 'Moscovo'
+        'country' => 'Russia',
+        'capital' => 'Moscow'
     ],
     [
-        'country' => 'Salomão',
+        'country' => 'Solomon Islands',
         'capital' => 'Honiara'
     ],
     [
-        'country' => 'Salvador',
-        'capital' => 'São Salvador'
+        'country' => 'El Salvador',
+        'capital' => 'San Salvador'
     ],
     [
         'country' => 'Samoa',
         'capital' => 'Apia'
     ],
     [
-        'country' => 'Santa Lúcia',
+        'country' => 'Saint Lucia',
         'capital' => 'Castries'
     ],
     [
-        'country' => 'São Cristóvão e Neves',
+        'country' => 'Saint Kitts and Nevis',
         'capital' => 'Basseterre'
     ],
     [
-        'country' => 'São Marinho',
-        'capital' => 'São Marinho'
+        'country' => 'San Marino',
+        'capital' => 'San Marino'
     ],
     [
-        'country' => 'São Tomé e Príncipe',
+        'country' => 'São Tomé and Príncipe',
         'capital' => 'São Tomé'
     ],
     [
-        'country' => 'São Vicente e Granadinas',
+        'country' => 'Saint Vincent and the Grenadines',
         'capital' => 'Kingstown'
     ],
     [
-        'country' => 'Seicheles',
-        'capital' => 'Vitória'
+        'country' => 'Seychelles',
+        'capital' => 'Victoria'
     ],
     [
         'country' => 'Senegal',
-        'capital' => 'Dacar'
+        'capital' => 'Dakar'
     ],
     [
-        'country' => 'Serra Leoa',
+        'country' => 'Sierra Leone',
         'capital' => 'Freetown'
     ],
     [
-        'country' => 'Sérvia',
-        'capital' => 'Belgrado'
+        'country' => 'Serbia',
+        'capital' => 'Belgrade'
     ],
     [
-        'country' => 'Singapura',
-        'capital' => 'Singapura'
+        'country' => 'Singapore',
+        'capital' => 'Singapore'
     ],
     [
-        'country' => 'Síria',
-        'capital' => 'Damasco'
+        'country' => 'Syria',
+        'capital' => 'Damascus'
     ],
     [
-        'country' => 'Somália',
-        'capital' => 'Mogadíscio'
+        'country' => 'Somalia',
+        'capital' => 'Mogadishu'
     ],
     [
-        'country' => 'Sri Lanca',
-        'capital' => 'Sri Jayawardenapura Kotte'
+        'country' => 'Sri Lanka',
+        'capital' => 'Sri Jayawardenepura Kotte'
     ],
     [
-        'country' => 'Suazilândia',
+        'country' => 'Eswatini',
         'capital' => 'Lobamba'
     ],
     [
-        'country' => 'Sudão',
-        'capital' => 'Cartum'
+        'country' => 'Sudan',
+        'capital' => 'Khartoum'
     ],
     [
-        'country' => 'Sudão do Sul',
+        'country' => 'South Sudan',
         'capital' => 'Juba'
     ],
     [
-        'country' => 'Suécia',
-        'capital' => 'Estocolmo'
+        'country' => 'Sweden',
+        'capital' => 'Stockholm'
     ],
     [
-        'country' => 'Suíça',
-        'capital' => 'Berna'
+        'country' => 'Switzerland',
+        'capital' => 'Bern'
     ],
     [
         'country' => 'Suriname',
         'capital' => 'Paramaribo'
     ],
     [
-        'country' => 'Tailândia',
-        'capital' => 'Banguecoque'
+        'country' => 'Thailand',
+        'capital' => 'Bangkok'
     ],
     [
-        'country' => 'Taiuã',
-        'capital' => 'Taipé'
+        'country' => 'Taiwan',
+        'capital' => 'Taipei'
     ],
     [
-        'country' => 'Tajiquistão',
-        'capital' => 'Duchambé'
+        'country' => 'Tajikistan',
+        'capital' => 'Dushanbe'
     ],
     [
-        'country' => 'Tanzânia',
+        'country' => 'Tanzania',
         'capital' => 'Dodoma'
     ],
     [
-        'country' => 'Timor-Leste',
-        'capital' => 'Díli'
+        'country' => 'East Timor',
+        'capital' => 'Dili'
     ],
     [
         'country' => 'Togo',
@@ -723,66 +723,66 @@ return [
     ],
     [
         'country' => 'Tonga',
-        'capital' => 'Nucualofa'
+        'capital' => 'Nuku\'alofa'
     ],
     [
-        'country' => 'Trindade e Tobago',
-        'capital' => 'Porto de Espanha'
+        'country' => 'Trinidad and Tobago',
+        'capital' => 'Port of Spain'
     ],
     [
-        'country' => 'Tunísia',
-        'capital' => 'Tunes'
+        'country' => 'Tunisia',
+        'capital' => 'Tunis'
     ],
     [
-        'country' => 'Turquemenistão',
-        'capital' => 'Asgabate'
+        'country' => 'Turkmenistan',
+        'capital' => 'Ashgabat'
     ],
     [
-        'country' => 'Turquia',
-        'capital' => 'Ancara'
+        'country' => 'Turkey',
+        'capital' => 'Ankara'
     ],
     [
         'country' => 'Tuvalu',
         'capital' => 'Funafuti'
     ],
     [
-        'country' => 'Ucrânia',
+        'country' => 'Ukraine',
         'capital' => 'Kiev'
     ],
     [
         'country' => 'Uganda',
-        'capital' => 'Campala'
+        'capital' => 'Kampala'
     ],
     [
-        'country' => 'Uruguai',
-        'capital' => 'Montevideu'
+        'country' => 'Uruguay',
+        'capital' => 'Montevideo'
     ],
     [
-        'country' => 'Usbequistão',
-        'capital' => 'Tasquente'
+        'country' => 'Uzbekistan',
+        'capital' => 'Tashkent'
     ],
     [
         'country' => 'Vanuatu',
-        'capital' => 'Porto Vila'
+        'capital' => 'Port Vila'
     ],
     [
-        'country' => 'Vaticano',
-        'capital' => 'Cidade do Vaticano'
+        'country' => 'Vatican City',
+        'capital' => 'Vatican City'
     ],
     [
         'country' => 'Venezuela',
         'capital' => 'Caracas'
     ],
     [
-        'country' => 'Vietname',
-        'capital' => 'Hanói'
+        'country' => 'Vietnam',
+        'capital' => 'Hanoi'
     ],
     [
-        'country' => 'Zâmbia',
-        'capital' => 'Lusaca'
+        'country' => 'Zambia',
+        'capital' => 'Lusaka'
     ],
     [
-        'country' => 'Zimbabué',
+        'country' => 'Zimbabwe',
         'capital' => 'Harare'
     ]
 ];
