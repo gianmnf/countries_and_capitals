@@ -105,7 +105,7 @@ class MainController extends Controller
 
         return view('game')->with([
             'country' => $quiz[$current_question]['country'],
-            'total_questions' => $total_questions,
+            'totalQuestions' => $total_questions,
             'currentQuestion' => $current_question,
             'answers' => $answers
         ]);
